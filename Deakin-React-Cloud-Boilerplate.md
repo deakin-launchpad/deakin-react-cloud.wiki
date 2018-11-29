@@ -1,5 +1,3 @@
-# Deakin React Cloud Boilerplate
-
 A boilerplate for Deakin Launchpad projects.
 
 ## Table of Contents
