@@ -1,5 +1,3 @@
-# Deakin React Boilerplate
-
 A boilerplate for react frontend projects.
 
 > Git Repo: https://github.com/deakin-launchpad/deakin-react-cloud
