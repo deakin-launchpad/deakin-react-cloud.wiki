@@ -124,4 +124,4 @@ To learn React, check out the  [React documentation](https://reactjs.org/).
 
 ## End notes
 
-Please [open an issue](https://github.com/deakin-launchpad/deakin-react-cloud/issues/new) or send a PR if you find something worth fixing. This document shall be upgraded timely according to requirements. Please don't hesitate to contact Nirav/Akash to help make this document better.
+Please [open an issue](https://github.com/deakin-launchpad/deakin-react-cloud/issues/new) or send a PR if you find something worth fixing. This document and the boilerplate shall be upgraded timely according to requirements. Please don't hesitate to contact Nirav/Akash to help make this document better.
